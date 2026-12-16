@@ -1,0 +1,5235 @@
+{
+  "generated_at_utc": "2026-12-16 14:59 UTC",
+  "total_targets": 30,
+  "audited_ok": 29,
+  "errors": 1,
+  "average_score": 76.3,
+  "perfect_100_count": 0,
+  "grade_a_count": 7,
+  "check_breakdown": {
+    "SEC-HTTPS": {
+      "title": "HTTPS / TLS Enforced",
+      "category": null,
+      "fail": 0,
+      "warn": 0,
+      "pass": 29
+    },
+    "SEC-HSTS": {
+      "title": "Strict-Transport-Security (HSTS) Header",
+      "category": null,
+      "fail": 0,
+      "warn": 7,
+      "pass": 22
+    },
+    "SEC-CSP": {
+      "title": "Content-Security-Policy (CSP) Header",
+      "category": null,
+      "fail": 0,
+      "warn": 16,
+      "pass": 13
+    },
+    "SEC-NOSNIFF": {
+      "title": "X-Content-Type-Options: nosniff",
+      "category": null,
+      "fail": 0,
+      "warn": 12,
+      "pass": 17
+    },
+    "SEC-FRAME": {
+      "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)",
+      "category": null,
+      "fail": 0,
+      "warn": 13,
+      "pass": 16
+    },
+    "SEC-DOTFILES": {
+      "title": "No Exposed /.env or /.git/HEAD",
+      "category": null,
+      "fail": 0,
+      "warn": 0,
+      "pass": 29
+    },
+    "SEC-SECRETS": {
+      "title": "Zero Hardcoded API Secrets in HTML",
+      "category": null,
+      "fail": 0,
+      "warn": 0,
+      "pass": 29
+    },
+    "PAY-PRIVACY": {
+      "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)",
+      "category": null,
+      "fail": 0,
+      "warn": 0,
+      "pass": 29
+    },
+    "PAY-TERMS": {
+      "title": "Terms of Service Link Present",
+      "category": null,
+      "fail": 0,
+      "warn": 0,
+      "pass": 29
+    },
+    "PAY-REFUND": {
+      "title": "Refund / Cancellation Policy Disclosure",
+      "category": null,
+      "fail": 0,
+      "warn": 22,
+      "pass": 7
+    },
+    "PAY-CONTACT": {
+      "title": "Clear Support / Contact Channel Visible",
+      "category": null,
+      "fail": 0,
+      "warn": 0,
+      "pass": 29
+    },
+    "PAY-PRICING": {
+      "title": "Transparent Public Pricing Signal",
+      "category": null,
+      "fail": 0,
+      "warn": 0,
+      "pass": 29
+    },
+    "A11Y-LANG": {
+      "title": "HTML lang Attribute Declared (WCAG 3.1.1)",
+      "category": null,
+      "fail": 0,
+      "warn": 0,
+      "pass": 29
+    },
+    "A11Y-VIEWPORT": {
+      "title": "Accessible Mobile Viewport (Zoom Permitted)",
+      "category": null,
+      "fail": 0,
+      "warn": 2,
+      "pass": 27
+    },
+    "A11Y-IMG-ALT": {
+      "title": "Image Alt-Text Coverage (>= 85%)",
+      "category": null,
+      "fail": 0,
+      "warn": 17,
+      "pass": 12
+    },
+    "A11Y-H1": {
+      "title": "Single Primary <h1> Heading",
+      "category": null,
+      "fail": 0,
+      "warn": 5,
+      "pass": 24
+    },
+    "GEO-LLMS": {
+      "title": "/llms.txt AI Discovery Manifest Present",
+      "category": null,
+      "fail": 0,
+      "warn": 8,
+      "pass": 21
+    },
+    "GEO-ROBOTS": {
+      "title": "/robots.txt Present & AI Search Bots Permitted",
+      "category": null,
+      "fail": 0,
+      "warn": 4,
+      "pass": 25
+    },
+    "GEO-JSONLD": {
+      "title": "Structured Data (JSON-LD Schema)",
+      "category": null,
+      "fail": 0,
+      "warn": 9,
+      "pass": 20
+    },
+    "GEO-OG": {
+      "title": "OpenGraph Social & Link Preview Tags",
+      "category": null,
+      "fail": 0,
+      "warn": 4,
+      "pass": 25
+    },
+    "GEO-CANONICAL": {
+      "title": "Canonical URL Tag Declared",
+      "category": null,
+      "fail": 0,
+      "warn": 4,
+      "pass": 25
+    },
+    "SEO-TITLE": {
+      "title": "Page <title> Length Optimal (12\u201370 chars)",
+      "category": null,
+      "fail": 0,
+      "warn": 3,
+      "pass": 26
+    },
+    "SEO-DESC": {
+      "title": "Meta Description Optimal (45\u2013170 chars)",
+      "category": null,
+      "fail": 0,
+      "warn": 2,
+      "pass": 27
+    },
+    "SEO-SITEMAP": {
+      "title": "XML Sitemap Available (/sitemap.xml)",
+      "category": null,
+      "fail": 0,
+      "warn": 11,
+      "pass": 18
+    },
+    "SEO-SPEED": {
+      "title": "Fast Initial Server Response (<= 1,800 ms)",
+      "category": null,
+      "fail": 0,
+      "warn": 26,
+      "pass": 3
+    }
+  },
+  "results": [
+    {
+      "name": "FacturFlow",
+      "url": "https://einvoice.ii-x.com",
+      "category": "EU E-Invoice SaaS",
+      "ok": true,
+      "http_status": 200,
+      "score": 97,
+      "grade": "A",
+      "passed": 24,
+      "warned": 1,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10348,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "PASS",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Twenty CRM",
+      "url": "https://twenty.com",
+      "category": "Open-Source CRM",
+      "ok": true,
+      "http_status": 200,
+      "score": 93,
+      "grade": "A",
+      "passed": 23,
+      "warned": 2,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "A11Y-IMG-ALT",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10390,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "PASS",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Apify",
+      "url": "https://apify.com",
+      "category": "Automation Store",
+      "ok": true,
+      "http_status": 200,
+      "score": 92,
+      "grade": "A",
+      "passed": 23,
+      "warned": 2,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "PAY-REFUND",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 12202,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Formbricks",
+      "url": "https://formbricks.com",
+      "category": "Open-Source SaaS",
+      "ok": true,
+      "http_status": 200,
+      "score": 92,
+      "grade": "A",
+      "passed": 23,
+      "warned": 2,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "PAY-REFUND",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 13011,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Infisical",
+      "url": "https://infisical.com",
+      "category": "Secrets OSS",
+      "ok": true,
+      "http_status": 200,
+      "score": 92,
+      "grade": "A",
+      "passed": 23,
+      "warned": 2,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "PAY-REFUND",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 15555,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Creem",
+      "url": "https://creem.io",
+      "category": "Merchant of Record",
+      "ok": true,
+      "http_status": 200,
+      "score": 91,
+      "grade": "A",
+      "passed": 22,
+      "warned": 3,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-NOSNIFF",
+        "A11Y-IMG-ALT",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 14712,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "PASS",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "LaunchShield",
+      "url": "https://audit.ii-x.com",
+      "category": "Pre-Launch Auditor",
+      "ok": true,
+      "http_status": 200,
+      "score": 91,
+      "grade": "A",
+      "passed": 23,
+      "warned": 2,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "GEO-LLMS",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10408,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "PASS",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "WARN",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Plane",
+      "url": "https://plane.so",
+      "category": "Open-Source PM",
+      "ok": true,
+      "http_status": 200,
+      "score": 88,
+      "grade": "B",
+      "passed": 22,
+      "warned": 3,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-CSP",
+        "PAY-REFUND",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10235,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Trigger.dev",
+      "url": "https://trigger.dev",
+      "category": "Background Jobs",
+      "ok": true,
+      "http_status": 200,
+      "score": 88,
+      "grade": "B",
+      "passed": 21,
+      "warned": 4,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-NOSNIFF",
+        "GEO-OG",
+        "SEO-TITLE",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 13028,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "PASS",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "WARN",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "WARN",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Payload CMS",
+      "url": "https://payloadcms.com",
+      "category": "Next.js CMS",
+      "ok": true,
+      "http_status": 200,
+      "score": 86,
+      "grade": "B",
+      "passed": 21,
+      "warned": 4,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-NOSNIFF",
+        "PAY-REFUND",
+        "GEO-JSONLD",
+        "GEO-CANONICAL"
+      ],
+      "elapsed_ms": 8632,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "WARN",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "WARN",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "PASS",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Supabase",
+      "url": "https://supabase.com",
+      "category": "BaaS / Postgres",
+      "ok": true,
+      "http_status": 200,
+      "score": 84,
+      "grade": "B",
+      "passed": 21,
+      "warned": 4,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "SEO-TITLE",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 9239,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "WARN",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Resend",
+      "url": "https://resend.com",
+      "category": "Email API",
+      "ok": true,
+      "http_status": 200,
+      "score": 83,
+      "grade": "B",
+      "passed": 21,
+      "warned": 3,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "PAY-REFUND",
+        "A11Y-VIEWPORT",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 13902,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "WARN",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Vercel",
+      "url": "https://vercel.com",
+      "category": "Hosting / Frontend",
+      "ok": true,
+      "http_status": 200,
+      "score": 81,
+      "grade": "B",
+      "passed": 20,
+      "warned": 5,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "PAY-REFUND",
+        "A11Y-VIEWPORT",
+        "A11Y-IMG-ALT",
+        "SEO-SITEMAP",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 12329,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "WARN",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Next.js",
+      "url": "https://nextjs.org",
+      "category": "Framework",
+      "ok": true,
+      "http_status": 200,
+      "score": 80,
+      "grade": "B",
+      "passed": 20,
+      "warned": 5,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "GEO-ROBOTS",
+        "SEO-SITEMAP",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 14210,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "PASS",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "WARN",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "n8n",
+      "url": "https://n8n.io",
+      "category": "Automation",
+      "ok": true,
+      "http_status": 200,
+      "score": 79,
+      "grade": "C",
+      "passed": 20,
+      "warned": 5,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-CSP",
+        "A11Y-IMG-ALT",
+        "GEO-LLMS",
+        "SEO-DESC",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 12706,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "PASS",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "WARN",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "WARN",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Cal.com",
+      "url": "https://cal.com",
+      "category": "Open-Source SaaS",
+      "ok": true,
+      "http_status": 200,
+      "score": 75,
+      "grade": "C",
+      "passed": 18,
+      "warned": 7,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-CSP",
+        "SEC-NOSNIFF",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "GEO-ROBOTS",
+        "SEO-SITEMAP"
+      ],
+      "elapsed_ms": 15789,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "WARN",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "PASS",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Directus",
+      "url": "https://directus.io",
+      "category": "Headless CMS",
+      "ok": true,
+      "http_status": 200,
+      "score": 74,
+      "grade": "C",
+      "passed": 18,
+      "warned": 7,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-CSP",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "A11Y-H1",
+        "GEO-JSONLD",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 13900,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "WARN",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "WARN",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Strapi",
+      "url": "https://strapi.io",
+      "category": "Headless CMS",
+      "ok": true,
+      "http_status": 200,
+      "score": 74,
+      "grade": "C",
+      "passed": 18,
+      "warned": 7,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-CSP",
+        "SEC-NOSNIFF",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "GEO-LLMS",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10865,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "WARN",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Appwrite",
+      "url": "https://appwrite.io",
+      "category": "BaaS OSS",
+      "ok": true,
+      "http_status": 200,
+      "score": 73,
+      "grade": "C",
+      "passed": 17,
+      "warned": 8,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-HSTS",
+        "SEC-CSP",
+        "SEC-NOSNIFF",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "SEO-SITEMAP",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 13268,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "WARN",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Medusa",
+      "url": "https://medusajs.com",
+      "category": "Commerce OSS",
+      "ok": true,
+      "http_status": 200,
+      "score": 72,
+      "grade": "C",
+      "passed": 18,
+      "warned": 6,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-CSP",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "A11Y-H1",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10382,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "WARN",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Coolify",
+      "url": "https://coolify.io",
+      "category": "Self-Hosting OSS",
+      "ok": true,
+      "http_status": 200,
+      "score": 69,
+      "grade": "C",
+      "passed": 16,
+      "warned": 8,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-HSTS",
+        "SEC-CSP",
+        "SEC-NOSNIFF",
+        "SEC-FRAME",
+        "A11Y-IMG-ALT",
+        "GEO-JSONLD",
+        "SEO-SITEMAP",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10679,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "WARN",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "PASS",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "WARN",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "PostHog",
+      "url": "https://posthog.com",
+      "category": "DevTools SaaS",
+      "ok": true,
+      "http_status": 200,
+      "score": 69,
+      "grade": "C",
+      "passed": 17,
+      "warned": 6,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-CSP",
+        "SEC-NOSNIFF",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 15675,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Documenso",
+      "url": "https://documenso.com",
+      "category": "Open-Source SaaS",
+      "ok": true,
+      "http_status": 200,
+      "score": 68,
+      "grade": "C",
+      "passed": 17,
+      "warned": 8,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-CSP",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "A11Y-H1",
+        "GEO-LLMS",
+        "GEO-JSONLD",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10525,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "WARN",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "WARN",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "WARN",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "PASS",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Plausible",
+      "url": "https://plausible.io",
+      "category": "Analytics SaaS",
+      "ok": true,
+      "http_status": 200,
+      "score": 66,
+      "grade": "C",
+      "passed": 16,
+      "warned": 9,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-HSTS",
+        "SEC-CSP",
+        "SEC-NOSNIFF",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "GEO-LLMS",
+        "SEO-TITLE",
+        "SEO-SITEMAP"
+      ],
+      "elapsed_ms": 9697,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "WARN",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "WARN",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "PASS",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "WARN",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "PASS",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Astro",
+      "url": "https://astro.build",
+      "category": "Framework",
+      "ok": true,
+      "http_status": 200,
+      "score": 63,
+      "grade": "D",
+      "passed": 15,
+      "warned": 10,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-HSTS",
+        "SEC-CSP",
+        "SEC-NOSNIFF",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "GEO-LLMS",
+        "GEO-JSONLD",
+        "SEO-SITEMAP",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 12259,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "WARN",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "PASS",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "PASS",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "WARN",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "WARN",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "FastAPI",
+      "url": "https://fastapi.tiangolo.com",
+      "category": "Python Framework",
+      "ok": true,
+      "http_status": 200,
+      "score": 55,
+      "grade": "D",
+      "passed": 14,
+      "warned": 9,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-HSTS",
+        "SEC-CSP",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "GEO-LLMS",
+        "GEO-JSONLD",
+        "GEO-OG",
+        "SEO-SITEMAP",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 11489,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "WARN",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "WARN",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "WARN",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "WARN",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "PASS",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "PocketBase",
+      "url": "https://pocketbase.io",
+      "category": "BaaS OSS",
+      "ok": true,
+      "http_status": 200,
+      "score": 49,
+      "grade": "F",
+      "passed": 13,
+      "warned": 10,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-HSTS",
+        "SEC-CSP",
+        "PAY-REFUND",
+        "A11Y-H1",
+        "GEO-LLMS",
+        "GEO-ROBOTS",
+        "GEO-JSONLD",
+        "GEO-CANONICAL",
+        "SEO-SITEMAP",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 19998,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "WARN",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "PASS",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "PASS",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "PASS",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "WARN",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "WARN",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "WARN",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "WARN",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "PASS",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "WARN",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Svelte",
+      "url": "https://svelte.dev",
+      "category": "Framework",
+      "ok": true,
+      "http_status": 200,
+      "score": 46,
+      "grade": "F",
+      "passed": 11,
+      "warned": 11,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-CSP",
+        "SEC-NOSNIFF",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-H1",
+        "GEO-JSONLD",
+        "GEO-OG",
+        "GEO-CANONICAL",
+        "SEO-DESC",
+        "SEO-SITEMAP",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10270,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "PASS",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "PASS",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "WARN",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "PASS",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "WARN",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "WARN",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "WARN",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "WARN",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    },
+    {
+      "name": "Hono",
+      "url": "https://hono.dev",
+      "category": "Edge Framework",
+      "ok": true,
+      "http_status": 200,
+      "score": 43,
+      "grade": "F",
+      "passed": 10,
+      "warned": 12,
+      "failed": 0,
+      "failed_ids": [],
+      "warned_ids": [
+        "SEC-HSTS",
+        "SEC-CSP",
+        "SEC-NOSNIFF",
+        "SEC-FRAME",
+        "PAY-REFUND",
+        "A11Y-IMG-ALT",
+        "GEO-ROBOTS",
+        "GEO-JSONLD",
+        "GEO-OG",
+        "GEO-CANONICAL",
+        "SEO-SITEMAP",
+        "SEO-SPEED"
+      ],
+      "elapsed_ms": 10179,
+      "checks": [
+        {
+          "id": "SEC-HTTPS",
+          "category": null,
+          "status": "PASS",
+          "title": "HTTPS / TLS Enforced"
+        },
+        {
+          "id": "SEC-HSTS",
+          "category": null,
+          "status": "WARN",
+          "title": "Strict-Transport-Security (HSTS) Header"
+        },
+        {
+          "id": "SEC-CSP",
+          "category": null,
+          "status": "WARN",
+          "title": "Content-Security-Policy (CSP) Header"
+        },
+        {
+          "id": "SEC-NOSNIFF",
+          "category": null,
+          "status": "WARN",
+          "title": "X-Content-Type-Options: nosniff"
+        },
+        {
+          "id": "SEC-FRAME",
+          "category": null,
+          "status": "WARN",
+          "title": "Clickjacking Protection (X-Frame-Options / frame-ancestors)"
+        },
+        {
+          "id": "SEC-DOTFILES",
+          "category": null,
+          "status": "PASS",
+          "title": "No Exposed /.env or /.git/HEAD"
+        },
+        {
+          "id": "SEC-SECRETS",
+          "category": null,
+          "status": "PASS",
+          "title": "Zero Hardcoded API Secrets in HTML"
+        },
+        {
+          "id": "PAY-PRIVACY",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Privacy Policy Link Present (Creem / Stripe / GDPR Required)"
+        },
+        {
+          "id": "PAY-TERMS",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Terms of Service Link Present"
+        },
+        {
+          "id": "PAY-REFUND",
+          "category": null,
+          "status": "WARN",
+          "title": "Refund / Cancellation Policy Disclosure"
+        },
+        {
+          "id": "PAY-CONTACT",
+          "category": null,
+          "status": "CRITICAL",
+          "title": "Clear Support / Contact Channel Visible"
+        },
+        {
+          "id": "PAY-PRICING",
+          "category": null,
+          "status": "PASS",
+          "title": "Transparent Public Pricing Signal"
+        },
+        {
+          "id": "A11Y-LANG",
+          "category": null,
+          "status": "PASS",
+          "title": "HTML lang Attribute Declared (WCAG 3.1.1)"
+        },
+        {
+          "id": "A11Y-VIEWPORT",
+          "category": null,
+          "status": "PASS",
+          "title": "Accessible Mobile Viewport (Zoom Permitted)"
+        },
+        {
+          "id": "A11Y-IMG-ALT",
+          "category": null,
+          "status": "WARN",
+          "title": "Image Alt-Text Coverage (>= 85%)"
+        },
+        {
+          "id": "A11Y-H1",
+          "category": null,
+          "status": "PASS",
+          "title": "Single Primary <h1> Heading"
+        },
+        {
+          "id": "GEO-LLMS",
+          "category": null,
+          "status": "PASS",
+          "title": "/llms.txt AI Discovery Manifest Present"
+        },
+        {
+          "id": "GEO-ROBOTS",
+          "category": null,
+          "status": "WARN",
+          "title": "/robots.txt Present & AI Search Bots Permitted"
+        },
+        {
+          "id": "GEO-JSONLD",
+          "category": null,
+          "status": "WARN",
+          "title": "Structured Data (JSON-LD Schema)"
+        },
+        {
+          "id": "GEO-OG",
+          "category": null,
+          "status": "WARN",
+          "title": "OpenGraph Social & Link Preview Tags"
+        },
+        {
+          "id": "GEO-CANONICAL",
+          "category": null,
+          "status": "WARN",
+          "title": "Canonical URL Tag Declared"
+        },
+        {
+          "id": "SEO-TITLE",
+          "category": null,
+          "status": "PASS",
+          "title": "Page <title> Length Optimal (12\u201370 chars)"
+        },
+        {
+          "id": "SEO-DESC",
+          "category": null,
+          "status": "PASS",
+          "title": "Meta Description Optimal (45\u2013170 chars)"
+        },
+        {
+          "id": "SEO-SITEMAP",
+          "category": null,
+          "status": "WARN",
+          "title": "XML Sitemap Available (/sitemap.xml)"
+        },
+        {
+          "id": "SEO-SPEED",
+          "category": null,
+          "status": "WARN",
+          "title": "Fast Initial Server Response (<= 1,800 ms)"
+        }
+      ]
+    }
+  ],
+  "failed_fetches": [
+    {
+      "name": "Dub.co",
+      "url": "https://dub.co",
+      "category": "Open-Source SaaS",
+      "ok": false,
+      "error": "Unable to reach https://dub.co/: <urlopen error _ssl.c:983: The handshake operation timed out>",
+      "elapsed_ms": 14208
+    }
+  ]
+}
